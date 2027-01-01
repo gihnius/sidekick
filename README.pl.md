@@ -107,16 +107,16 @@ Te ustawienia dotyczą narzędzi agenta, a nie poleceń wpisywanych przez Ciebie
 
 ## Pobieranie
 
-Na stronie [Releases](https://github.com/gihnius/sidekick/releases) rozwiń **Assets** przy najnowszej wersji. Aby sprawdzić architekturę procesora, wpisz w terminalu `uname -m`. Archiwa **Source code** tworzone przez GitHub nie zawierają aplikacji.
+Kliknij nazwę pliku w tabeli, aby pobrać najnowszą wersję. Starsze wersje znajdziesz na stronie [Releases](https://github.com/gihnius/sidekick/releases). Aby sprawdzić architekturę procesora, wpisz w terminalu `uname -m`. Archiwa **Source code** tworzone przez GitHub nie zawierają aplikacji.
 
 | System | Procesor | Plik |
 | --- | --- | --- |
-| macOS | Apple silicon (`arm64`) | `sidekick-darwin-arm64.dmg` |
-| macOS | Intel (`x86_64`) | `sidekick-darwin-x64.dmg` |
-| Linux | Intel/AMD (`x86_64`) | `sidekick-linux-x64` |
-| Linux | ARM64 (`aarch64`) | `sidekick-linux-arm64` |
+| macOS | Apple silicon (`arm64`) | [`sidekick-darwin-arm64.dmg`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-darwin-arm64.dmg) |
+| macOS | Intel (`x86_64`) | [`sidekick-darwin-x64.dmg`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-darwin-x64.dmg) |
+| Linux | Intel/AMD (`x86_64`) | [`sidekick-linux-x64`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-linux-x64) |
+| Linux | ARM64 (`aarch64`) | [`sidekick-linux-arm64`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-linux-arm64) |
 
-Aby sprawdzić plik, wykonaj `shasum -a 256 PLIK` na macOS lub `sha256sum PLIK` na Linuksie. Zamiast `PLIK` wpisz nazwę pliku. Porównaj wynik z odpowiednim wpisem w `checksums.txt` z tego samego wydania.
+Aby sprawdzić plik, wykonaj `shasum -a 256 PLIK` na macOS lub `sha256sum PLIK` na Linuksie. Zamiast `PLIK` wpisz nazwę pliku. Porównaj wynik z odpowiednim wpisem w [`checksums.txt`](https://github.com/gihnius/sidekick/releases/latest/download/checksums.txt) z tego samego wydania.
 
 ## Instalacja
 
@@ -124,7 +124,7 @@ Aby sprawdzić plik, wykonaj `shasum -a 256 PLIK` na macOS lub `sha256sum PLIK` 
 
 Jeśli na Macu korzystasz z samodzielnego pliku wykonywalnego, zamknij program i jednorazowo zainstaluj aplikację z obrazu DMG. Kolejne aktualizacje wykonasz w aplikacji.
 
-**Linux z pulpitem (Debian, Ubuntu)** — Pobierz `install-desktop.sh` oraz odpowiedni plik wykonywalny z tego samego wydania. Zapisz oba pliki w jednym folderze, nie zmieniając ich nazw. W tym folderze wykonaj:
+**Linux z pulpitem (Debian, Ubuntu)** — Pobierz [`install-desktop.sh`](https://github.com/gihnius/sidekick/releases/latest/download/install-desktop.sh) oraz odpowiedni plik wykonywalny z tego samego wydania. Zapisz oba pliki w jednym folderze, nie zmieniając ich nazw. W tym folderze wykonaj:
 
 ```sh
 sh install-desktop.sh
@@ -181,4 +181,4 @@ Nie. Udostępniamy skompilowaną aplikację. W tym repozytorium znajdziesz porad
 
 [Zgłaszając problem](https://github.com/gihnius/sidekick/issues), podaj wersję Sidekick, system, procesor i kroki pozwalające odtworzyć problem. Nie publikuj kluczy, prywatnych rozmów ani plików.
 
-Licencje komponentów zewnętrznych znajdziesz w pliku `THIRD-PARTY-NOTICES.txt` dołączonym do każdego wydania.
+Licencje komponentów zewnętrznych znajdziesz w pliku [`THIRD-PARTY-NOTICES.txt`](https://github.com/gihnius/sidekick/releases/latest/download/THIRD-PARTY-NOTICES.txt) dołączonym do każdego wydania.

@@ -107,16 +107,16 @@ Estos ajustes se aplican a las herramientas del agente, no a los comandos que es
 
 ## Descarga
 
-En [Releases](https://github.com/gihnius/sidekick/releases), despliega **Assets** en la versión más reciente. Si no sabes qué archivo elegir, ejecuta `uname -m` en el terminal. Los archivos **Source code** que genera GitHub no contienen la aplicación.
+Descarga la última versión desde la tabla. Para ver versiones anteriores, consulta [Releases](https://github.com/gihnius/sidekick/releases). Si no sabes qué archivo elegir, ejecuta `uname -m` en el terminal. Los archivos **Source code** que genera GitHub no contienen la aplicación.
 
 | Sistema | Procesador | Archivo |
 | --- | --- | --- |
-| macOS | Chip de Apple (`arm64`) | `sidekick-darwin-arm64.dmg` |
-| macOS | Intel (`x86_64`) | `sidekick-darwin-x64.dmg` |
-| Linux | Intel/AMD (`x86_64`) | `sidekick-linux-x64` |
-| Linux | ARM64 (`aarch64`) | `sidekick-linux-arm64` |
+| macOS | Chip de Apple (`arm64`) | [`sidekick-darwin-arm64.dmg`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-darwin-arm64.dmg) |
+| macOS | Intel (`x86_64`) | [`sidekick-darwin-x64.dmg`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-darwin-x64.dmg) |
+| Linux | Intel/AMD (`x86_64`) | [`sidekick-linux-x64`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-linux-x64) |
+| Linux | ARM64 (`aarch64`) | [`sidekick-linux-arm64`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-linux-arm64) |
 
-Para verificar la descarga, ejecuta `shasum -a 256 ARCHIVO` en macOS o `sha256sum ARCHIVO` en Linux. Sustituye `ARCHIVO` por el nombre del archivo y compara el resultado con la entrada correspondiente de `checksums.txt` de la misma versión.
+Para verificar la descarga, ejecuta `shasum -a 256 ARCHIVO` en macOS o `sha256sum ARCHIVO` en Linux. Sustituye `ARCHIVO` por el nombre del archivo y compara el resultado con la entrada correspondiente de [`checksums.txt`](https://github.com/gihnius/sidekick/releases/latest/download/checksums.txt) de la misma versión.
 
 ## Instalación
 
@@ -124,7 +124,7 @@ Para verificar la descarga, ejecuta `shasum -a 256 ARCHIVO` en macOS o `sha256su
 
 Si usabas un ejecutable independiente en Mac, cierra el programa e instala la aplicación desde el DMG una vez. Después podrás actualizarla desde la propia aplicación.
 
-**Escritorio Linux (Debian, Ubuntu)** — Descarga `install-desktop.sh` y el ejecutable de Linux correspondiente de la misma versión. Guárdalos en la misma carpeta sin cambiarles el nombre. Desde esa carpeta, ejecuta:
+**Escritorio Linux (Debian, Ubuntu)** — Descarga [`install-desktop.sh`](https://github.com/gihnius/sidekick/releases/latest/download/install-desktop.sh) y el ejecutable de Linux correspondiente de la misma versión. Guárdalos en la misma carpeta sin cambiarles el nombre. Desde esa carpeta, ejecuta:
 
 ```sh
 sh install-desktop.sh
@@ -181,4 +181,4 @@ No. Distribuimos la aplicación compilada. Este repositorio contiene las guías 
 
 Al [informar de un problema](https://github.com/gihnius/sidekick/issues), incluye la versión de Sidekick, el sistema operativo, el procesador y los pasos para reproducirlo. No publiques claves, conversaciones ni archivos privados.
 
-Las licencias de terceros se incluyen en `THIRD-PARTY-NOTICES.txt` en cada versión.
+Las licencias de terceros se incluyen en [`THIRD-PARTY-NOTICES.txt`](https://github.com/gihnius/sidekick/releases/latest/download/THIRD-PARTY-NOTICES.txt) en cada versión.

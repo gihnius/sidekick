@@ -107,16 +107,16 @@ Sidekick 把 AI 对话、智能体、笔记、项目文件和终端放在同一�
 
 ## 下载
 
-进入 [Releases](https://github.com/gihnius/sidekick/releases)，展开最新版的 **Assets**。不确定处理器类型时，可在终端运行 `uname -m`。GitHub 自动生成的 **Source code** 压缩包不含应用，无需下载。
+点击下表中的文件名即可下载最新版。旧版本见 [Releases](https://github.com/gihnius/sidekick/releases)。不确定处理器类型时，可在终端运行 `uname -m`。GitHub 自动生成的 **Source code** 压缩包不含应用，无需下载。
 
 | 系统 | 处理器 | 下载文件 |
 | --- | --- | --- |
-| macOS | Apple 芯片（`arm64`） | `sidekick-darwin-arm64.dmg` |
-| macOS | Intel（`x86_64`） | `sidekick-darwin-x64.dmg` |
-| Linux | Intel/AMD（`x86_64`） | `sidekick-linux-x64` |
-| Linux | ARM64（`aarch64`） | `sidekick-linux-arm64` |
+| macOS | Apple 芯片（`arm64`） | [`sidekick-darwin-arm64.dmg`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-darwin-arm64.dmg) |
+| macOS | Intel（`x86_64`） | [`sidekick-darwin-x64.dmg`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-darwin-x64.dmg) |
+| Linux | Intel/AMD（`x86_64`） | [`sidekick-linux-x64`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-linux-x64) |
+| Linux | ARM64（`aarch64`） | [`sidekick-linux-arm64`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-linux-arm64) |
 
-校验下载文件：macOS 运行 `shasum -a 256 FILE`，Linux 运行 `sha256sum FILE`，将 `FILE` 替换为文件名。请与同一版本 `checksums.txt` 中对应的值核对。
+校验下载文件：macOS 运行 `shasum -a 256 FILE`，Linux 运行 `sha256sum FILE`，将 `FILE` 替换为文件名。请与同一版本 [`checksums.txt`](https://github.com/gihnius/sidekick/releases/latest/download/checksums.txt) 中对应的值核对。
 
 ## 安装
 
@@ -124,7 +124,7 @@ Sidekick 把 AI 对话、智能体、笔记、项目文件和终端放在同一�
 
 如果之前在 Mac 上直接运行单个可执行文件，请先退出，再用 DMG 安装一次。之后可以在应用内更新。
 
-**Linux 桌面（Debian、Ubuntu）** — 将同一版本的 `install-desktop.sh` 和对应的 Linux 程序下载到同一个文件夹，保留原文件名。在该目录运行：
+**Linux 桌面（Debian、Ubuntu）** — 将同一版本的 [`install-desktop.sh`](https://github.com/gihnius/sidekick/releases/latest/download/install-desktop.sh) 和对应的 Linux 程序下载到同一个文件夹，保留原文件名。在该目录运行：
 
 ```sh
 sh install-desktop.sh
@@ -181,4 +181,4 @@ Sidekick 运行时每 48 小时检查一次更新，每个新版本只发一条�
 
 [反馈问题](https://github.com/gihnius/sidekick/issues)时，请附上 Sidekick 版本、操作系统、处理器和复现步骤。不要公开密钥、私人对话或文件。
 
-第三方许可声明见各版本随附的 `THIRD-PARTY-NOTICES.txt`。
+第三方许可声明见各版本随附的 [`THIRD-PARTY-NOTICES.txt`](https://github.com/gihnius/sidekick/releases/latest/download/THIRD-PARTY-NOTICES.txt)。

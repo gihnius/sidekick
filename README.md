@@ -107,16 +107,16 @@ These settings govern the agent's tools, not commands you type in the terminal. 
 
 ## Download
 
-Open [Releases](https://github.com/gihnius/sidekick/releases) and expand **Assets** on the latest release. Use `uname -m` in Terminal if you're unsure which file to choose. Ignore GitHub's **Source code** archives; they do not contain the app.
+Download the latest version from the table below. For older versions, see [Releases](https://github.com/gihnius/sidekick/releases). Use `uname -m` in Terminal if you're unsure which file to choose. Ignore GitHub's **Source code** archives; they do not contain the app.
 
 | System | Processor | Download |
 | --- | --- | --- |
-| macOS | Apple silicon (`arm64`) | `sidekick-darwin-arm64.dmg` |
-| macOS | Intel (`x86_64`) | `sidekick-darwin-x64.dmg` |
-| Linux | Intel/AMD (`x86_64`) | `sidekick-linux-x64` |
-| Linux | ARM64 (`aarch64`) | `sidekick-linux-arm64` |
+| macOS | Apple silicon (`arm64`) | [`sidekick-darwin-arm64.dmg`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-darwin-arm64.dmg) |
+| macOS | Intel (`x86_64`) | [`sidekick-darwin-x64.dmg`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-darwin-x64.dmg) |
+| Linux | Intel/AMD (`x86_64`) | [`sidekick-linux-x64`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-linux-x64) |
+| Linux | ARM64 (`aarch64`) | [`sidekick-linux-arm64`](https://github.com/gihnius/sidekick/releases/latest/download/sidekick-linux-arm64) |
 
-To verify a download, compare its hash with the matching entry in `checksums.txt` from the same release. Run `shasum -a 256 FILE` on macOS or `sha256sum FILE` on Linux, replacing `FILE` with the filename.
+To verify a download, compare its hash with the matching entry in [`checksums.txt`](https://github.com/gihnius/sidekick/releases/latest/download/checksums.txt) from the same release. Run `shasum -a 256 FILE` on macOS or `sha256sum FILE` on Linux, replacing `FILE` with the filename.
 
 ## Install
 
@@ -124,7 +124,7 @@ To verify a download, compare its hash with the matching entry in `checksums.txt
 
 If you previously ran a standalone Mac executable, quit it and install the app from the DMG once. Future updates work from inside the app.
 
-**Linux desktop (Debian, Ubuntu)** — Download `install-desktop.sh` alongside your Linux binary from the same release. Keep the original names. In that directory, run:
+**Linux desktop (Debian, Ubuntu)** — Download [`install-desktop.sh`](https://github.com/gihnius/sidekick/releases/latest/download/install-desktop.sh) alongside your Linux binary from the same release. Keep the original names. In that directory, run:
 
 ```sh
 sh install-desktop.sh
@@ -181,4 +181,4 @@ No. We distribute the compiled application. This repository hosts the public gui
 
 [Report a problem](https://github.com/gihnius/sidekick/issues) with your Sidekick version, OS, processor and steps to reproduce. Leave out keys, personal conversations and private files.
 
-Third-party licenses are included in `THIRD-PARTY-NOTICES.txt` in each release.
+Third-party licenses are included in [`THIRD-PARTY-NOTICES.txt`](https://github.com/gihnius/sidekick/releases/latest/download/THIRD-PARTY-NOTICES.txt) in each release.
